@@ -4,7 +4,7 @@
 
 
 ## 以上为最新地址，可直接访问。
-色福吧永久地址!![](https://www.mgjav.com/favicon.ico)[https://www.mgjav.com](https://www.mgjav.com)（需翻墙）
+色福吧永久地址!![](https://www.mgjav.com/favicon.ico)[https://www.mgjav.com](https://www.mgjav.com)
 
 ***
 
