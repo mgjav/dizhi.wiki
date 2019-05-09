@@ -1,10 +1,10 @@
-# sefu8最新地址发布页
+# mgjav最新地址发布页
 
 [https://www.mgjav.com](https://www.mgjav.com)
 
 
-## 以上为最新地址，可直接访问。
-色福吧永久地址!![](https://www.mgjav.com/favicon.ico)[https://www.mgjav.com](https://www.mgjav.com)
+## 以上为最新地址，可直接访问
+蘑菇JAV永久地址!![](https://www.mgjav.com/favicon.ico)[https://www.mgjav.com](https://www.mgjav.com)
 
 ***
 
