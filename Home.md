@@ -1,6 +1,7 @@
 # mgjav最新地址发布页
 
 [https://www.mgjav.com](https://www.mgjav.com)
+[https://www.mgjav02.com](https://www.mgjav02.com)
 
 
 ## 以上为最新地址，可直接访问
